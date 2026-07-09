@@ -1,0 +1,58 @@
+======================================================================
+                 BioInsight AI v1.0
+        Intelligent Quality Assessment Assistant
+======================================================================
+
+Report ID      : BI-20260709-231409
+Generated      : 09 July 2026 11:14 PM
+Sample         : SRR19383418
+FastQC Version : 0.12.1
+
+======================================================================
+FASTQC SUMMARY STATISTICS
+======================================================================
+Total Reads     : 26,957,166
+Sequence Length : 80 bp
+GC Content      : 41.0 %
+
+======================================================================
+AI QUALITY PREDICTION
+======================================================================
+
+Predicted Quality     : Moderate
+Prediction Model      : RandomForestClassifier
+Prediction Confidence : 87.0%
+BioInsight Score      : 67.5/100
+
+Confidence is derived from the probability assigned by the trained RandomForestClassifier model using sequencing statistics and FastQC quality metrics.
+
+======================================================================
+BIOLOGICAL INTERPRETATION
+======================================================================
+The sequencing dataset passed the majority of quality checks. However, some FastQC modules reported warnings or failures that may influence downstream analysis.
+- GC distribution deviates from the expected profile.
+- Elevated sequence duplication may introduce quantification bias.
+- Adapter contamination was not detected.
+- Base quality remained consistently high across reads.
+
+======================================================================
+RISK ASSESSMENT
+======================================================================
+PASS Modules            5
+WARN Modules            2
+FAIL Modules            2
+GC Bias                 High
+Sequence Duplication    High
+Adapter Contamination   Low
+Overall Risk            Moderate
+
+======================================================================
+RECOMMENDATIONS
+======================================================================
+✓ Proceed with alignment after reviewing failed FastQC modules.
+✓ Monitor duplicate reads during downstream analysis.
+✓ Perform MultiQC for project-wide quality assessment.
+✓ Continue with downstream analyses including alignment, read quantification and differential expression analysis.
+
+======================================================================
+This report was generated using BioInsight AI v1.0. AI predictions should be interpreted alongside the original FastQC report and expert review.

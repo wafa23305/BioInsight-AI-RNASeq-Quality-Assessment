@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1 Score,Cross Validation
+Logistic Regression,1.0,1.0,1.0,1.0,0.96
+Decision Tree,1.0,1.0,1.0,1.0,0.92
+Random Forest,1.0,1.0,1.0,1.0,1.0
+K-Nearest Neighbors,0.625,0.594,0.625,0.596,0.44
+Support Vector Machine,0.375,0.141,0.375,0.205,0.52
